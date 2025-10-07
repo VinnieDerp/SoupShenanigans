@@ -1,0 +1,17 @@
+.health {
+    -unity-font-style: bold;
+    font-size: 50px;
+    color: rgb(255, 0, 0);
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: rgb(0, 0, 0);
+}
+
+.counterattack {
+    font-size: 50px;
+    -unity-text-outline-width: 2px;
+    -unity-text-outline-color: rgb(0, 0, 0);
+    position: absolute;
+    right: 0;
+    color: rgb(128, 128, 128);
+    -unity-font-style: bold;
+}
